@@ -6,7 +6,7 @@ import org.springframework.boot.context.properties.bind.DefaultValue;
 import java.math.BigDecimal;
 
 @Entity
-@Table(name = "dahlia_varieties")
+@Table(name = "variety")
 public class DahliaEntity {
     @Id
     @GeneratedValue(strategy =  GenerationType.IDENTITY)
@@ -16,10 +16,10 @@ public class DahliaEntity {
     @Column(nullable = false, length = 100)
     private String varietyName;
 
-    @Column(name = "color", nullable = false, length = 50)
+    @Column(name = "color_id", nullable = false, length = 50)
     private String color;
 
-    @Column(name = "bloom_form", nullable = false, length = 50)
+    @Column(name = "bloom_form_id", nullable = false, length = 50)
     private String bloomForm;
 
     @Column(name = "plant_height", nullable = false)
